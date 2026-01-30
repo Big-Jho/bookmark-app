@@ -2,6 +2,7 @@ module.exports = {
   content: ["./*.html"],
   theme: {
     screens: {
+      vs: "400px",
       sm: "480px",
       md: "768px",
       lg: "1020px",
