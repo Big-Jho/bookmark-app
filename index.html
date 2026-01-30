@@ -1,0 +1,669 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/main.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap"
+      rel="stylesheet"
+    />
+    <title>My BookMark App</title>
+  </head>
+
+  <body class="bg-white relative">
+    <!-- Navbar section -->
+    <nav
+      class="section-container pt-12 pb-8 flex flex-row items-center justify-between"
+      id="navbar"
+    >
+      <!-- Logo -->
+      <a href="#"> <img src="./images/logo-bookmark.svg" alt="logo" /></a>
+
+      <!-- Hamburger Button -->
+      <button
+        id="menu-btn"
+        class="block hamburger md:hidden focus:outline-none"
+        type="button"
+      >
+        <span class="hamburger-top bg-black"></span>
+        <span class="hamburger-middle bg-black"></span>
+        <span class="hamburger-bottom bg-black"></span>
+      </button>
+
+      <!-- Main menu -->
+      <div class="hidden md:flex flex-row items-center justify-between gap-8">
+        <a
+          href="#features"
+          class="text-gray-400 hover:text-softRed uppercase tracking-widest transition-menu"
+        >
+          Features
+        </a>
+        <a
+          href="#download"
+          class="text-gray-400 hover:text-softRed uppercase tracking-widest transition-menu"
+        >
+          Download
+        </a>
+        <a
+          href="#faq"
+          class="text-gray-400 hover:text-softRed uppercase tracking-widest transition-menu"
+        >
+          Faq
+        </a>
+        <a
+          href="#login"
+          class="bg-softRed outline outline-softRed hover:bg-white hover:text-softRed rounded-md text-white uppercase tracking-wide px-7 py-2 shadow"
+        >
+          Login
+        </a>
+      </div>
+    </nav>
+
+    <!-- Mobile menu -->
+    <div
+      class="opacity-0 md:hidden w-full min-h-screen fixed top-0 left-0 bg-veryDarkBlue/90 -z-40"
+      id="mobile-menu"
+    >
+      <div
+        class="section-container pt-12 pb-8 flex flex-row items-center justify-between"
+      >
+        <a href="#">
+          <img src="./images/logo-bookmark-footer.svg" alt="logo"
+        /></a>
+
+        <button
+          class="block hamburger md:hidden focus:outline-none"
+          type="button"
+        >
+          <span class="hamburger-top bg-white"></span>
+          <span class="hamburger-middle bg-white"></span>
+          <span class="hamburger-bottom bg-white"></span>
+        </button>
+      </div>
+
+      <div
+        class="section-container pb-8 flex flex-col divide-y divide-gray-500 items-center justify-center text-center"
+      >
+        <a
+          href="#features"
+          class="text-white hover:text-softRed uppercase py-4 w-full tracking-widest transition-menu"
+        >
+          Features
+        </a>
+        <a
+          href="#download"
+          class="text-white hover:text-softRed uppercase py-4 w-full tracking-widest transition-menu"
+        >
+          Download
+        </a>
+        <a
+          href="#faq"
+          class="text-white hover:text-softRed uppercase py-4 w-full tracking-widest transition-menu"
+        >
+          Faq
+        </a>
+        <a
+          href="#login"
+          class="text-white hover:text-softRed uppercase py-4 w-full tracking-widest transition-menu"
+        >
+          Login
+        </a>
+      </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="w-full my-10 relative overflow-hidden" id="hero">
+      <!-- Rounded-bg -->
+      <div class="hidden lg:block w-full h-full absolute -z-10">
+        <div class="bg-rounded absolute bottom-0 left-[65%] -z-10"></div>
+      </div>
+
+      <!-- Hero Container -->
+      <div class="section-container w-full h-full pb-10">
+        <div
+          class="flex flex-col lg:flex-row items-center justify-center gap-y-0 gap-x-8"
+        >
+          <div
+            class="space-y-8 lg:space-y-12 w-full lg:w-1/2 order-2 lg:order-1"
+          >
+            <h1
+              class="text-3xl md:text-3xl lg:text-5xl xl:text-6xl font-semibold text-center lg:text-left"
+            >
+              A Simple Bookmark Manager
+            </h1>
+
+            <p
+              class="text-gray-400 text-base md:text-lg lg:text-xl xl:text-2xl text-center lg:text-left max-w-md mx-auto lg:mx-0"
+            >
+              A clean and simple interface to organize your favourite websites.
+              Open a new browser tab and see your sites load instantly. Try it
+              for free.
+            </p>
+
+            <div
+              class="flex flex-row items-center justify-center lg:justify-start gap-4"
+            >
+              <a
+                href="#login"
+                class="btn bg-softBlue outline-softBlue hover:bg-white hover:text-softBlue text-white"
+              >
+                Get It On Chrome
+              </a>
+              <a
+                href="#login"
+                class="btn bg-gray-300 outline-gray-300 hover:bg-white hover:text-black text-black"
+              >
+                Get It On Firefox
+              </a>
+            </div>
+          </div>
+
+          <!-- Image//Illustration -->
+          <div class="w-full lg:w-1/2 order-1 lg:order-2">
+            <img
+              src="./images/illustration-hero.svg"
+              alt="alt"
+              class="w-full z-10"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="relative" id="features">
+      <!-- Rounded-bg-left -->
+      <div class="hidden lg:block w-full h-full absolute -z-10">
+        <div class="bg-rounded-left"></div>
+      </div>
+
+      <!-- Section container -->
+      <div class="section-container">
+        <h2 class="section-header">Features</h2>
+        <p class="section-description">
+          Our aim is to make it quick and easy for you to access your favourite
+          websites. Your bookmarks sync between your devices so you can access
+          them on the go.
+        </p>
+
+        <div class="mx-auto py-10 w-full">
+          <!-- Tabs -->
+          <div
+            class="flex flex-col md:flex-row gap-y-4 items-center justify-center md:items-end max-w-2xl mx-auto"
+          >
+            <!-- Button 1 -->
+            <div class="w-full border-b border-gray-200 group tab">
+              <button
+                class="flex flex-col justify-center items-center mx-auto hover:text-softRed text-gray-700 pb-3 border-b-4 border-softRed"
+                data-target="panel-1"
+              >
+                Simple Bookmarking
+              </button>
+            </div>
+
+            <!-- Button 2 -->
+            <div class="w-full border-b border-gray-200 group tab">
+              <button
+                class="flex flex-col justify-center items-center mx-auto hover:text-softRed text-gray-700 pb-3 border-softRed"
+                data-target="panel-2"
+              >
+                Speedy Searching
+              </button>
+            </div>
+
+            <!-- Button 3 -->
+            <div class="w-full border-b border-gray-200 group tab">
+              <button
+                class="flex flex-col justify-center items-center mx-auto hover:text-softRed text-gray-700 pb-3 border-softRed"
+                data-target="panel-3"
+              >
+                Easy Sharing
+              </button>
+            </div>
+          </div>
+
+          <!-- Panel one -->
+          <div class="pb-10 max-w-5xl mx-auto my-12 panel panel-1">
+            <div
+              class="flex flex-col md:flex-row items-center md:items-start justify-center gap-x-10 gap-y-14 z-10"
+            >
+              <!-- Image//Illustration -->
+              <div class="w-full md:w-1/2">
+                <img
+                  src="./images/illustration-features-tab-1.svg"
+                  alt="alt"
+                  class="w-full z-10"
+                />
+              </div>
+
+              <div class="w-full md:w-1/2">
+                <h1
+                  class="text-3xl md:text-3xl lg:text-4xl font-semibold text-center md:text-left mb-6"
+                >
+                  Simple Bookmarking
+                </h1>
+
+                <p
+                  class="text-gray-400 text-base text-center md:text-left max-w-md mx-auto md:mx-0 mb-8"
+                >
+                  A clean and simple interface to organize your favourite
+                  websites. Open a new browser tab and see your sites load
+                  instantly. Try it for free.
+                </p>
+
+                <div
+                  class="flex flex-row items-center justify-center md:justify-start gap-4"
+                >
+                  <a
+                    href="#login"
+                    class="btn bg-softBlue outline-softBlue hover:bg-white hover:text-softBlue text-white"
+                  >
+                    More Info
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Panel 2 -->
+          <div class="pb-10 max-w-5xl mx-auto my-12 panel panel-2 hidden">
+            <div
+              class="flex flex-col md:flex-row items-center md:items-start justify-center gap-x-10 gap-y-14 z-10"
+            >
+              <!-- Image//Illustration -->
+              <div class="w-full md:w-1/2">
+                <img
+                  src="./images/illustration-features-tab-2.svg"
+                  alt="alt"
+                  class="w-full z-10"
+                />
+              </div>
+
+              <div class="w-full md:w-1/2">
+                <h1
+                  class="text-3xl md:text-3xl lg:text-4xl font-semibold text-center md:text-left mb-6"
+                >
+                  Intelligent search
+                </h1>
+
+                <p
+                  class="text-gray-400 text-base text-center md:text-left max-w-md mx-auto md:mx-0 mb-8"
+                >
+                  Our powerful search feature will help you find saved sites in
+                  no time at all. No need to trawl through all of your
+                  bookmarks.
+                </p>
+
+                <div
+                  class="flex flex-row items-center justify-center md:justify-start gap-4"
+                >
+                  <a
+                    href="#login"
+                    class="btn bg-softBlue outline-softBlue hover:bg-white hover:text-softBlue text-white"
+                  >
+                    More Info
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Panel 3 -->
+          <div class="pb-10 max-w-5xl mx-auto my-12 panel panel-3 hidden">
+            <div
+              class="flex flex-col md:flex-row items-center md:items-start justify-center gap-x-10 gap-y-14 z-10"
+            >
+              <!-- Image//Illustration -->
+              <div class="w-full md:w-1/2">
+                <img
+                  src="./images/illustration-features-tab-3.svg"
+                  alt="alt"
+                  class="w-full z-10"
+                />
+              </div>
+
+              <div class="w-full md:w-1/2">
+                <h1
+                  class="text-3xl md:text-3xl lg:text-4xl font-semibold text-center md:text-left mb-6"
+                >
+                  Share your bookmarks
+                </h1>
+
+                <p
+                  class="text-gray-400 text-base text-center md:text-left max-w-md mx-auto md:mx-0 mb-8"
+                >
+                  Easily share your bookmarks and collections with others.
+                  Create a shareable a link that you can send at the click of a
+                  button.
+                </p>
+
+                <div
+                  class="flex flex-row items-center justify-center md:justify-start gap-4"
+                >
+                  <a
+                    href="#login"
+                    class="btn bg-softBlue outline-softBlue hover:bg-white hover:text-softBlue text-white"
+                  >
+                    More Info
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Download Section -->
+    <secction id="download" class="mt-20">
+      <div class="section-container">
+        <h2 class="section-header pt-10">Download the Extension</h2>
+        <p class="section-description">
+          We've got more browsers in the pipeline. Please do let us know if
+          you've got a favourite you'd like us to prioritize.
+        </p>
+      </div>
+
+      <!-- Downoad flex -->
+      <div
+        class="mt-8 grid grid-cols-1 md:grid-cols-3 gap-3 lg:gap-8 pt-6 mx-auto max-w-5xl px-4"
+      >
+        <!-- Download panel 1 -->
+        <div
+          class="flex flex-col items-center shadow-xl gap-y-6 text-center pt-6 pb-4 rounded-lg"
+        >
+          <img
+            src="./images/logo-chrome.svg"
+            alt="chrome"
+            class="block mx-auto"
+          />
+          <h2 class="font-semibold text-lg">Add to Chrome</h2>
+
+          <p class="section-description">Minimun Version 62</p>
+
+          <div class="bg-dots h-2 bg-repeat-x w-full"></div>
+
+          <div class="px-6 md:px-3 lg:px-6 w-full">
+            <button
+              class="inline-block w-full outline px-3 py-3 md:px-6 md:py-3 shadow transition-menu rounded-lg bg-softBlue hover:bg-white text-white hover:text-softBlue outline-softBlue tracking-tight"
+            >
+              Add & Install Extension
+            </button>
+          </div>
+        </div>
+
+        <!-- Download panel 2 -->
+        <div
+          class="flex flex-col items-center shadow-xl gap-y-6 text-center pt-6 pb-4 md:translate-y-4 rounded-lg"
+        >
+          <img
+            src="./images/logo-firefox.svg"
+            alt="chrome"
+            class="block mx-auto"
+          />
+          <h2 class="font-semibold text-lg">Add to Firefox</h2>
+
+          <p class="section-description">Minimun Version 55</p>
+
+          <div class="bg-dots h-2 bg-repeat-x w-full"></div>
+
+          <div class="px-6 md:px-3 lg:px-6 w-full">
+            <button
+              class="inline-block w-full outline px-3 py-3 md:px-6 md:py-3 shadow transition-menu rounded-lg bg-softBlue hover:bg-white text-white hover:text-softBlue outline-softBlue tracking-tight"
+            >
+              Add & Install Extension
+            </button>
+          </div>
+        </div>
+
+        <!-- Download panel 3 -->
+        <div
+          class="flex flex-col items-center shadow-xl gap-y-6 text-center pt-6 pb-4 md:translate-y-8 rounded-lg"
+        >
+          <img
+            src="./images/logo-opera.svg"
+            alt="chrome"
+            class="block mx-auto"
+          />
+          <h2 class="font-semibold text-lg">Add to Opera</h2>
+
+          <p class="section-description">Minimun Version 46</p>
+
+          <div class="bg-dots h-2 bg-repeat-x w-full"></div>
+
+          <div class="px-6 md:px-3 lg:px-6 w-full">
+            <button
+              class="inline-block w-full outline px-3 py-3 md:px-6 md:py-3 shadow transition-menu rounded-lg bg-softBlue hover:bg-white text-white hover:text-softBlue outline-softBlue tracking-tight"
+            >
+              Add & Install Extension
+            </button>
+          </div>
+        </div>
+      </div>
+    </secction>
+
+    <!-- FAQ -->
+    <section id="faq" class="mt-20 py-16 bg-white">
+      <div class="section-container">
+        <h2 class="section-header pt-10">Frequently Asked Questions</h2>
+        <p class="section-description">
+          Here are some of our FAQs. If you have any other questions you'd like
+          answered please feel free to email us.
+        </p>
+
+        <!-- @todo - Main Accordion -->
+        <div class="mx-auto max-w-3xl py-8 mt-8" id="accordions">
+          <!-- Accordion 1 -->
+          <div class="border-b border-gray-300 py-4 accordion">
+            <div class="flex flex-row justify-between items-center">
+              <p
+                class="text-gray-500 hover:text-softRed text-lg accordion-question transition-all duration-300"
+              >
+                What is Bookmark?
+              </p>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="18"
+                height="12"
+                class="text-gray-500 accordion-controller transition-all duration-300"
+              >
+                <path
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="3"
+                  d="M1 1l8 8 8-8"
+                />
+              </svg>
+            </div>
+            <p class="text-gray-400 mt-3 accordion-answer hidden">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugiat,
+              repellat amet doloribus consequuntur eos similique provident
+              tempora voluptates iure quia fuga dicta voluptatibus culpa
+              mollitia recusandae delectus id suscipit labore?
+            </p>
+          </div>
+          <!-- Accordion 2 -->
+          <div class="border-b border-gray-300 py-4 accordion">
+            <div class="flex flex-row justify-between items-center">
+              <p
+                class="text-gray-500 hover:text-softRed text-lg accordion-question transition-all duration-300"
+              >
+                How can I request a new browser?
+              </p>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="18"
+                height="12"
+                class="text-gray-500 accordion-controller transition-all duration-300"
+              >
+                <path
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="3"
+                  d="M1 1l8 8 8-8"
+                />
+              </svg>
+            </div>
+            <p class="text-gray-400 mt-3 accordion-answer hidden">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugiat,
+              repellat amet doloribus consequuntur eos similique provident
+              tempora voluptates iure quia fuga dicta voluptatibus culpa
+              mollitia recusandae delectus id suscipit labore?
+            </p>
+          </div>
+          <!-- Accordion 3 -->
+          <div class="border-b border-gray-300 py-4 accordion">
+            <div class="flex flex-row justify-between items-center">
+              <p
+                class="text-gray-500 hover:text-softRed text-lg accordion-question transition-all duration-300"
+              >
+                Is there a mobile app?
+              </p>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="18"
+                height="12"
+                class="text-gray-500 accordion-controller transition-all duration-300"
+              >
+                <path
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="3"
+                  d="M1 1l8 8 8-8"
+                />
+              </svg>
+            </div>
+            <p class="text-gray-400 mt-3 accordion-answer hidden">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugiat,
+              repellat amet doloribus consequuntur eos similique provident
+              tempora voluptates iure quia fuga dicta voluptatibus culpa
+              mollitia recusandae delectus id suscipit labore?
+            </p>
+          </div>
+
+          <!-- Accordion 4 -->
+          <div class="border-b border-gray-300 py-4 accordion">
+            <div class="flex flex-row justify-between items-center">
+              <p
+                class="text-gray-500 hover:text-softRed text-lg accordion-question transition-all duration-300"
+              >
+                What about other Chromium browsers
+              </p>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="18"
+                height="12"
+                class="text-gray-500 accordion-controller transition-all duration-300"
+              >
+                <path
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="3"
+                  d="M1 1l8 8 8-8"
+                />
+              </svg>
+            </div>
+            <p class="text-gray-400 mt-3 accordion-answer hidden">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugiat,
+              repellat amet doloribus consequuntur eos similique provident
+              tempora voluptates iure quia fuga dicta voluptatibus culpa
+              mollitia recusandae delectus id suscipit labore?
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sunscribe section -->
+    <section id="subscribe" class="mt-20 py-16 bg-softBlue text-white">
+      <div
+        class="section-container flex flex-col justify-center items-center text-center gap-y-6"
+      >
+        <p class="uppercase font-extralight tracking-wider">
+          35,000+ Already Joined
+        </p>
+        <h2 class="max-w-md font-bold text-3xl mx-auto">
+          Stay up-to-date with what we're doing
+        </h2>
+
+        <!-- form -->
+        <form
+          class="flex flex-col md:flex-row justify-center items-center gap-x-2 gap-y-4 mt-2"
+        >
+          <input
+            type="text"
+            class="bg-white px-4 py-2 rounded-lg min-w-[13.5rem] text-black placeholder:text-gray-400 focus:outline-none"
+            placeholder="Enter your email address"
+          />
+
+          <button
+            class="bg-softRed px-4 py-2 rounded-lg font-semibold hover:bg-opacity-70"
+          >
+            Contact Us
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="footer" class="bg-gray-800 text-white py-16">
+      <div
+        class="section-container flex flex-col md:flex-row justify-between gap-y-10"
+      >
+        <!-- Logo and Links -->
+        <div
+          class="flex flex-col md:flex-row items-center justify-center gap-10"
+        >
+          <img src="./images/logo-bookmark-footer.svg" alt="logo-footer" />
+          <div class="flex flex-col md:flex-row gap-10 items-center">
+            <a
+              href="#features"
+              class="text-gray-400 hover:text-softRed uppercase tracking-widest transition-menu"
+            >
+              Features
+            </a>
+            <a
+              href="#download"
+              class="text-gray-400 hover:text-softRed uppercase tracking-widest transition-menu"
+            >
+              Download
+            </a>
+            <a
+              href="#faq"
+              class="text-gray-400 hover:text-softRed uppercase tracking-widest transition-menu"
+            >
+              Faq
+            </a>
+          </div>
+        </div>
+
+        <!-- Socials -->
+        <div class="flex flex-row gap-10 items-center justify-center">
+          <a href="#" class="text-white hover:text-softRed">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24">
+              <path
+                fill="currentColor"
+                fill-rule="evenodd"
+                d="M22.675 0H1.325C.593 0 0 .593 0 1.325v21.351C0 23.407.593 24 1.325 24H12.82v-9.294H9.692v-3.622h3.128V8.413c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12V24h6.116c.73 0 1.323-.593 1.323-1.325V1.325C24 .593 23.407 0 22.675 0z"
+              />
+            </svg>
+          </a>
+          <a href="#" class="text-white hover:text-softRed">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="20">
+              <path
+                fill="currentColor"
+                fill-rule="evenodd"
+                d="M24 2.557a9.83 9.83 0 0 1-2.828.775A4.932 4.932 0 0 0 23.337.608a9.864 9.864 0 0 1-3.127 1.195A4.916 4.916 0 0 0 16.616.248c-3.179 0-5.515 2.966-4.797 6.045A13.978 13.978 0 0 1 1.671 1.149a4.93 4.93 0 0 0 1.523 6.574 4.903 4.903 0 0 1-2.229-.616c-.054 2.281 1.581 4.415 3.949 4.89a4.935 4.935 0 0 1-2.224.084 4.928 4.928 0 0 0 4.6 3.419A9.9 9.9 0 0 1 0 17.54a13.94 13.94 0 0 0 7.548 2.212c9.142 0 14.307-7.721 13.995-14.646A10.025 10.025 0 0 0 24 2.557z"
+              />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </footer>
+    <script src="js/script.js"></script>
+  </body>
+</html>

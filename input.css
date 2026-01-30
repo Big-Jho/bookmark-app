@@ -1,0 +1,97 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.transition-menu {
+  @apply transition-all duration-200;
+}
+
+.hamburger {
+  cursor: pointer;
+  width: 24px;
+  height: 24px;
+  transition: all 0.25s;
+  position: relative;
+}
+
+.hamburger-top,
+.hamburger-middle,
+.hamburger-bottom {
+  @apply bg-black;
+  content: "";
+  position: absolute;
+  width: 24px;
+  height: 3px;
+  top: 0;
+  left: 0;
+  transform: rotate(0);
+  transition: all 0.5s;
+}
+
+.hamburger-middle {
+  transform: translateY(7px);
+}
+
+.hamburger-bottom {
+  transform: translateY(14px);
+}
+
+.open {
+  transform: rotate(90deg);
+  transform: translateY(0px);
+}
+
+.open .hamburger-top {
+  transform: rotate(45deg) translateY(6px) translateX(6px);
+  @apply bg-white;
+}
+
+.open .hamburger-middle {
+  display: none;
+  @apply bg-white;
+}
+
+.open .hamburger-bottom {
+  transform: rotate(-45deg) translateY(6px) translateX(-6px);
+  @apply bg-white;
+}
+
+.bg-rounded {
+  @apply w-[1000px] h-[300px] rounded-bl-[200px] bg-softBlue;
+}
+
+.bg-rounded-left {
+  @apply w-[1000px] h-[300px] rounded-br-[200px] bg-softBlue absolute bottom-0 right-[65%] -z-10;
+}
+
+.section-container {
+  @apply container mx-auto px-4 md:px-6;
+}
+
+.btn {
+  @apply outline font-semibold rounded-sm px-5 py-3 md:px-6 md:py-4 shadow transition-menu;
+}
+
+.section-header {
+  @apply text-3xl md:text-3xl lg:text-4xl font-semibold text-center py-6 pt-12;
+}
+
+.section-description {
+  @apply text-gray-400 text-base text-center  max-w-lg mx-auto;
+}
+
+.bg-dots {
+  background-image: url("../images/bg-dots.svg");
+}
+
+.text-softred {
+  @apply text-softRed;
+}
+
+.rotate {
+  @apply rotate-180;
+}
+
+.bringFront {
+  @apply z-40;
+}
